@@ -1,0 +1,17 @@
+{
+    "type": "dir",
+    "perms": "rwx",
+    "children": {
+        "home": {
+            "type": "dir",
+            "perms": "rwx",
+            "children": {
+                "texto.txt": {
+                    "type": "file",
+                    "perms": "rw",
+                    "content": "hola mundo"
+                }
+            }
+        }
+    }
+}
