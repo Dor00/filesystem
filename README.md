@@ -1,3 +1,9 @@
+Por:    
+    Dorian Garcia    
+    Fredy Hoyos    
+
+            
+
 # 📁 Sistema de Archivos Virtual con Visualización
 
 Un sistema de archivos virtual implementado en Python que simula un sistema de archivos completo con permisos, rutas absolutas/relativas y visualización en tiempo real del árbol de directorios.
@@ -313,6 +319,7 @@ dot -V
 1. Describe el comando y operación exacta
 2. Incluye el output de `tree` relevante
 3. Especifica tu entorno (OS, Python version)
+
 
 
 
